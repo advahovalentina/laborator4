@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Logs / runtime
+logs/
+wp-content/
+*.log
+
+# Docker build cache artifacts (на всякий)
+*.tar.gz
+
+# Внутреннее
+.env

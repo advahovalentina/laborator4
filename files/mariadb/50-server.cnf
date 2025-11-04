@@ -1,0 +1,8 @@
+
+[mysqld]
+log_error = /var/log/mysql/error.log
+
+socket = /var/run/mysqld/mysqld.sock
+character-set-server = utf8mb4
+collation-server = utf8mb4_unicode_ci
+bind-address = 127.0.0.1
